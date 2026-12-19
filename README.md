@@ -1,26 +1,17 @@
-<div align="center">
-
-# GemfileParser
+<h1 align="center">
+  <a href="https://ydah.github.io/gemfile_parser/"><img src="docs/gem.svg" width="80" alt=""></a><br>
+  gemfile_parser
+</h1>
 
 <p align="center">
   <a href="https://rubygems.org/gems/gemfile_parser"><img src="https://img.shields.io/gem/v/gemfile_parser?style=flat-square&amp;label=gem&amp;color=319e8c&amp;logo=rubygems&amp;logoColor=white" alt="RubyGems version"></a>
-  <a href="https://rubygems.org/gems/gemfile_parser"><img src="https://img.shields.io/gem/dt/gemfile_parser?style=flat-square&amp;label=downloads&amp;color=4d69af" alt="Total RubyGems downloads"></a>
   <a href="gemfile_parser.gemspec"><img src="https://img.shields.io/badge/Ruby-2.7%2B-cc342d?style=flat-square&amp;logo=ruby&amp;logoColor=white" alt="Ruby &gt;= 2.7.0"></a>
-  <a href="LICENSE.txt"><img src="https://img.shields.io/badge/license-MIT-356aa0?style=flat-square" alt="MIT license"></a>
+  <a href="https://rubygems.org/gems/gemfile_parser"><img src="https://img.shields.io/gem/dt/gemfile_parser?style=flat-square&amp;label=downloads&amp;color=4d69af" alt="Total RubyGems downloads"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/ydah/gemfile_parser/actions/workflows/codeql.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/gemfile_parser/codeql.yml?style=flat-square&amp;branch=main&amp;label=CodeQL" alt="CodeQL status"></a>
-  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/changelog-history-626b80?style=flat-square" alt="Changelog"></a>
-  <a href="https://github.com/ydah/gemfile_parser/issues"><img src="https://img.shields.io/github/issues/ydah/gemfile_parser?style=flat-square&amp;label=issues" alt="Open issues"></a>
-  <a href="https://codeclimate.com/github/ydah/gemfile_parser/maintainability"><img src="https://api.codeclimate.com/v1/badges/88f18df50b88c8ec2cd0/maintainability" alt="Maintainability"></a>
+  <a href="https://ydah.github.io/gemfile_parser/">Website</a> · <a href="#installation">Installation</a> · <a href="#usage">Usage</a>
 </p>
-
-<p align="center">
-  <a href="#installation">Installation</a> · <a href="#usage">Usage</a> · <a href="#development">Development</a> · <a href="#contributing">Contributing</a> · <a href="#license">License</a>
-</p>
-
-</div>
 
 A simple Gemfile parser.
 
